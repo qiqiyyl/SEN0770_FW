@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "product": "SEN0770",
+  "releases": [
+    {
+      "tag": "v0.1.0-rc.1",
+      "version": "0.1.0-rc.1",
+      "channel": "prerelease",
+      "calibration_scope": "device_specific",
+      "allowed_runtime_serials": [
+        "006132744236"
+      ],
+      "assets": [
+        {
+          "name": "SEN0770_0.1.0-rc.1_measured006132744236.zip",
+          "bytes": 595527,
+          "sha256": "b1e866af42ada68632a10293a2c7444403ed9e17db6d14adabd4a2dafc0c2a88",
+          "url": "https://github.com/qiqiyyl/SEN0770_FW/releases/download/v0.1.0-rc.1/SEN0770_0.1.0-rc.1_measured006132744236.zip"
+        },
+        {
+          "name": "SEN0770_0.1.0-rc.1_006132744236_app.bin",
+          "bytes": 1399200,
+          "sha256": "8377422b1a5303c7b12a25e1fac76109f2687db31ed9bbcdf75df0d4bf691a79",
+          "url": "https://github.com/qiqiyyl/SEN0770_FW/releases/download/v0.1.0-rc.1/SEN0770_0.1.0-rc.1_006132744236_app.bin"
+        },
+        {
+          "name": "sensor_build.json",
+          "bytes": 1339,
+          "sha256": "7cd5fa75a639357dfa0eca156327eefb4701654acc567f0f2840974f79af0111",
+          "url": "https://github.com/qiqiyyl/SEN0770_FW/releases/download/v0.1.0-rc.1/sensor_build.json"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "bytes": 303,
+          "sha256": "f322fbff5212adee402dbf80e292ce4bc8105a4e6acdcd947ae6984799311c0a",
+          "url": "https://github.com/qiqiyyl/SEN0770_FW/releases/download/v0.1.0-rc.1/SHA256SUMS.txt"
+        }
+      ]
+    }
+  ]
+}
